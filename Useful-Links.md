@@ -1,0 +1,1 @@
+* Art asset tips: https://blogs.unity3d.com/2011/09/02/art-assets-best-practice-guide/
